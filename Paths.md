@@ -25,7 +25,7 @@ Here are the **basic stats** for the Hunt:
 *  SPEED : **14**
 
 ## Ability
-When the character uses his ability, increases his **ATK** by **15%**, his **CRITRATE** by **20%** and his **CRITDMG** by **30%**.
+When the character uses his ability, increases his **ATK** by **15%**, his **CRITRATE** by **30%** and his **CRITDMG** by **20%**.
 
 This ability **counts as an attack**.
 Theses effects are **only for one attack**.
@@ -33,9 +33,9 @@ Theses effects are **only for one attack**.
 ## Ultime
 Ultime points required : **110**
 
-Description : When the character uses his ultime, inflicts an attack equivalent to **240%** of its **ATK** on the choosed ennemy.
+Description : When the character uses his ultime, inflicts an attack equivalent to **190%** of its **ATK** on the choosed ennemy.
 
-#### Note : This ultime **counts as an attack**.
+**Note** : This ultime **counts as an attack**.
 
 # Abundance
 
@@ -79,7 +79,7 @@ When the character uses his ability, he can choose a character to update its sta
 - Upgrade the target's **CRITRATE** by **35**%
 - Upgrade the target's **ATK** by **25**% of the target's ATK
 
-This ability **does not count as an attack**.
+This ability **counts as an attack**.
 The effect applied **disappear right after** the target **did an attack**.
 
 ## Ultime
@@ -109,6 +109,6 @@ This ability **counts as an attack**.
 ## Ultime
 Ultime points required : **130**
 
-Description : when the character uses his ultime, creates a shield for each character equal to **40**% of their **DEF** + **20**
+Description : When the character uses his ultime, creates a shield for each character equal to **40**% of their **DEF** + **20**
 
 #### Note : This ultime **counts as an attack**.
