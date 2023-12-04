@@ -59,7 +59,7 @@ Ultime points required : **125**
 
 Description : When the character uses his ultime, heals every character at **20%** of their **HPMAX** + **40**.
 
-#### Note : This ultime **counts as an attack**.
+**Note** : This ultime **counts as an attack**.
 
 # Harmony
 
@@ -87,7 +87,7 @@ Ultime points required : **130**
 
 Description : When the character uses his ultime, upgrade every character's **ATK** at **25**% of their respective **ATK**, upgrade every character's **CRITRATE** by **30**% and every character's **CRITDMG** by **15**%.
 
-#### Note : This ultime **does not counts as an attack**. The effects lasts **2 turns**.
+**Note** : This ultime **does not counts as an attack**. The effects lasts **2 turns**.
 
 # Preservation
 
@@ -111,4 +111,4 @@ Ultime points required : **130**
 
 Description : When the character uses his ultime, creates a shield for each character equal to **40**% of their **DEF** + **20**
 
-#### Note : This ultime **counts as an attack**.
+**Note** : This ultime **counts as an attack**.
